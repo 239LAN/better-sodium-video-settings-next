@@ -45,6 +45,9 @@ jar {
 	from('LICENSE') {
 		rename { "${it}_${archives_name}" }
 	}
+	from('LICENSE-MIT') {
+		rename { "${it}_${archives_name}" }
+	}
 }
 
 publishing {

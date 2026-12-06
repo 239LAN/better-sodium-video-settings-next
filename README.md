@@ -40,7 +40,7 @@ Better Sodium Video Settings Button Next（缩写 `bsvsbn`）是一款面向 Min
 
 1. 安装 Minecraft 26.1 至 26.3 中任一版本与对应版本的 Fabric Loader。
 2. 将 Sodium 0.8.x 或 0.9.x 的 Fabric 版本放入游戏目录下的 `mods` 文件夹。
-3. 将本模组文件 `bsvsbn-1.0.0.jar` 放入同一 `mods` 文件夹。
+3. 将本模组文件 `bsvsbn-1.1.0.jar` 放入同一 `mods` 文件夹。
 4. 启动游戏客户端。
 
 ## 使用
@@ -73,7 +73,7 @@ Better Sodium Video Settings Button Next（缩写 `bsvsbn`）是一款面向 Min
 构建产物位于：
 
 ```text
-build/libs/bsvsbn-1.0.0.jar
+build/libs/bsvsbn-1.1.0.jar
 ```
 
 Minecraft 26.x 已不再使用混淆映射，本项目采用 Fabric Loom 的无重映射（no-remap）模式，无需 Yarn 或 Mojang 映射。
@@ -89,11 +89,13 @@ src/main/resources/fabric.mod.json
 
 ## 版本说明
 
-当前版本为 `1.0.0`，面向 Minecraft 26.3（Fabric）。本版本仅提供 Fabric 构建，不包含 NeoForge 模块。
+当前版本为 `1.1.0`，面向 Minecraft 26.1 至 26.3（Fabric）。`1.0.0` 作为历史版本保留在 Releases 中，面向 Minecraft 26.3。本版本仅提供 Fabric 构建，不包含 NeoForge 模块。
 
 ## 许可证
 
-本项目采用 MIT 许可证，详见 `LICENSE` 文件。
+本项目自 `1.1.0` 起采用 GNU Affero General Public License v3.0（AGPL-3.0），详见 `LICENSE` 文件。
+
+原始项目代码的 MIT 许可证与版权声明保留于 `LICENSE-MIT` 文件。
 
 ## 致谢
 
@@ -102,4 +104,4 @@ src/main/resources/fabric.mod.json
 
 ## English Summary
 
-Better Sodium Video Settings Button Next is a client-side Fabric mod for Minecraft 26.3. It restores the vanilla Video Settings entry and adds a button to the vanilla video settings screen that opens Sodium's video settings. Sodium 0.9.x is required. Reese's Sodium Options is supported automatically. The mod is client-only and distributed under the MIT License.
+Better Sodium Video Settings Button Next is a client-side Fabric mod for Minecraft 26.1 through 26.3. It restores the vanilla Video Settings entry and adds a button to the vanilla video settings screen that opens Sodium's video settings. Sodium 0.8.x or 0.9.x is required. Reese's Sodium Options is supported automatically. The mod is client-only and distributed under the GNU Affero General Public License v3.0 (AGPL-3.0).

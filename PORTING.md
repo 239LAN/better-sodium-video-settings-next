@@ -55,4 +55,4 @@ Results:
 ./gradlew build
 ```
 
-The output jar is `build/libs/bsvsbn-1.0.0.jar`.
+The output jar is `build/libs/bsvsbn-1.1.0.jar`.

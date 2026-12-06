@@ -11,7 +11,7 @@
 		"homepage": "https://pieman.dev",
 		"sources": "https://github.com/239LAN/better-sodium-video-settings-next"
 	},
-	"license": "MIT",
+	"license": "AGPL-3.0-only",
 	"icon": "assets/bsvsbn/logo.png",
 	"environment": "client",
 	"mixins": [
