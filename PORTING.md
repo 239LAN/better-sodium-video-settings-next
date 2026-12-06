@@ -1,10 +1,10 @@
 # Porting notes: Minecraft 26.3 (Fabric)
 
-This branch ports the mod from Minecraft 1.21.11 / Architectury to Minecraft 26.3 on Fabric.
+The main branch ports the mod from Minecraft 1.21.11 / Architectury to Minecraft 26.3 on Fabric.
 
 ## Build changes
 
-| Item | 1.21.x branch | 26.3-fabric branch |
+| Item | 1.21.x branch | main branch |
 | --- | --- | --- |
 | Platform | Architectury (Fabric + NeoForge) | Fabric only |
 | Minecraft | 1.21.11 | 26.3 |
