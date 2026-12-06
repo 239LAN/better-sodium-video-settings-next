@@ -2,7 +2,7 @@
 
 ## 项目简介
 
-Better Sodium Video Settings Button Next（缩写 `bsvsbn`）是一款面向 Minecraft 26.3（Fabric）的客户端模组。其设计目标在于恢复原版“Video Settings”入口，并在保留原版视频设置界面结构的前提下，提供进入 Sodium 视频设置界面的独立入口。
+Better Sodium Video Settings Button Next（缩写 `bsvsbn`）是一款面向 Minecraft 26.1 至 26.3（Fabric）的客户端模组。其设计目标在于恢复原版“Video Settings”入口，并在保留原版视频设置界面结构的前提下，提供进入 Sodium 视频设置界面的独立入口。
 
 本模组不修改 Sodium 的渲染行为，亦不替代 Sodium 的设置界面；其作用仅限于界面导航与入口整合。
 
@@ -10,11 +10,11 @@ Better Sodium Video Settings Button Next（缩写 `bsvsbn`）是一款面向 Min
 
 1. **恢复原版入口**
 
-   Minecraft 26.3 安装 Sodium 后，选项界面的“Video Settings”按钮通常直接进入 Sodium 设置界面。本模组将该按钮恢复为进入原版视频设置界面。
+   在 Minecraft 26.1 至 26.3 中安装 Sodium 后，选项界面的“Video Settings”按钮通常直接进入 Sodium 设置界面。本模组将该按钮恢复为进入原版视频设置界面。
 
 2. **提供 Sodium 入口**
 
-   在原版视频设置界面底部新增“Sodium Video Settings”按钮。点击该按钮后，进入 Sodium 0.9.x 的视频设置界面。
+   在原版视频设置界面底部新增“Sodium Video Settings”按钮。点击该按钮后，进入 Sodium 0.8.x 或 0.9.x 的视频设置界面。
 
 3. **兼容 Reese's Sodium Options**
 
@@ -28,16 +28,18 @@ Better Sodium Video Settings Button Next（缩写 `bsvsbn`）是一款面向 Min
 
 | 项目 | 要求 |
 | --- | --- |
-| Minecraft | 26.3 |
+| Minecraft | 26.1、26.1.1、26.1.2、26.2、26.3 |
 | 模组加载器 | Fabric Loader 0.20.1 及以上 |
 | Java | 25 及以上 |
-| Sodium | 0.9.x（必需） |
+| Sodium | 0.8.x 或 0.9.x（必需） |
 | Fabric API | 非必需 |
+
+上述版本共用同一构建，无需按游戏版本分别安装。当前构建已在 Minecraft 26.1.1、26.2 与 26.3 的开发客户端完成验证。
 
 ## 安装
 
-1. 安装 Minecraft 26.3 与对应版本的 Fabric Loader。
-2. 将 Sodium 0.9.x 的 Fabric 版本放入游戏目录下的 `mods` 文件夹。
+1. 安装 Minecraft 26.1 至 26.3 中任一版本与对应版本的 Fabric Loader。
+2. 将 Sodium 0.8.x 或 0.9.x 的 Fabric 版本放入游戏目录下的 `mods` 文件夹。
 3. 将本模组文件 `bsvsbn-1.0.0.jar` 放入同一 `mods` 文件夹。
 4. 启动游戏客户端。
 

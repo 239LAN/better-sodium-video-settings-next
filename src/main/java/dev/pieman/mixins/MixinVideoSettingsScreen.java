@@ -1,5 +1,6 @@
 package dev.pieman.mixins;
 
+import dev.pieman.util.ScreenUtil;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Options;
 import net.minecraft.client.gui.components.Button;
@@ -40,7 +41,7 @@ public abstract class MixinVideoSettingsScreen extends OptionsSubScreen {
     private void bsvsbn$openSodiumVideoSettings() {
         Screen screen = this.bsvsbn$createSodiumScreen();
         if (screen != null) {
-            this.minecraft.gui.setScreen(screen);
+            ScreenUtil.setScreen(this.minecraft, screen);
         }
     }
 
