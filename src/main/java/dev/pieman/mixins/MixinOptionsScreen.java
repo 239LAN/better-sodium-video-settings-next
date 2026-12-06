@@ -33,7 +33,7 @@ public abstract class MixinOptionsScreen extends Screen {
 
     @Dynamic
     @Inject(method = "lambda$init$2", at = @At("HEAD"), cancellable = true)
-    private void bsvsb$openVanillaVideoSettings(CallbackInfoReturnable<Screen> cir) {
+    private void bsvsbn$openVanillaVideoSettings(CallbackInfoReturnable<Screen> cir) {
         cir.setReturnValue(new VideoSettingsScreen(this, this.minecraft, this.options));
     }
 }

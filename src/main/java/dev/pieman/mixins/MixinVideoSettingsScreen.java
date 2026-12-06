@@ -30,27 +30,27 @@ public abstract class MixinVideoSettingsScreen extends OptionsSubScreen {
     @Override
     protected void addFooter() {
         LinearLayout row = this.layout.addToFooter(LinearLayout.horizontal().spacing(8));
-        row.addChild(Button.builder(Component.translatable("text.bsvsb.sodiumvideosettings"),
-                button -> this.bsvsb$openSodiumVideoSettings()).width(150).build());
+        row.addChild(Button.builder(Component.translatable("text.bsvsbn.sodiumvideosettings"),
+                button -> this.bsvsbn$openSodiumVideoSettings()).width(150).build());
         row.addChild(Button.builder(CommonComponents.GUI_DONE,
                 button -> this.onClose()).width(150).build());
     }
 
     @Unique
-    private void bsvsb$openSodiumVideoSettings() {
-        Screen screen = this.bsvsb$createSodiumScreen();
+    private void bsvsbn$openSodiumVideoSettings() {
+        Screen screen = this.bsvsbn$createSodiumScreen();
         if (screen != null) {
             this.minecraft.gui.setScreen(screen);
         }
     }
 
     @Unique
-    private Screen bsvsb$createSodiumScreen() {
+    private Screen bsvsbn$createSodiumScreen() {
         try {
             Class<?> sodiumVideoSettings = Class.forName("net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen");
             return (Screen) sodiumVideoSettings.getMethod("createScreen", Screen.class).invoke(null, this);
         } catch (ReflectiveOperationException | LinkageError e) {
-            LoggerFactory.getLogger("bsvsb").error("Failed to open Sodium's video settings screen", e);
+            LoggerFactory.getLogger("bsvsbn").error("Failed to open Sodium's video settings screen", e);
             return null;
         }
     }

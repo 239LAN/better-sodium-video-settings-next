@@ -1,22 +1,22 @@
 {
 	"schemaVersion": 1,
-	"id": "bsvsb",
+	"id": "bsvsbn",
 	"version": "${version}",
-	"name": "Better Sodium Video Settings Button",
+	"name": "Better Sodium Video Settings Button Next",
 	"description": "Changes the Sodium Video settings back to the original, You can get to the Sodium Video Settings page via the Vanilla video settings page.",
 	"authors": [
 		"PiemanDev"
 	],
 	"contact": {
 		"homepage": "https://pieman.dev",
-		"sources": "https://github.com/piemanau/better-sodium-video-settings"
+		"sources": "https://github.com/239LAN/better-sodium-video-settings-next"
 	},
 	"license": "MIT",
-	"icon": "assets/bsvsb/logo.png",
+	"icon": "assets/bsvsbn/logo.png",
 	"environment": "client",
 	"mixins": [
 		{
-			"config": "bsvsb.mixins.json",
+			"config": "bsvsbn.mixins.json",
 			"environment": "client"
 		}
 	],
