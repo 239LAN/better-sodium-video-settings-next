@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "dev.pieman.mixins",
+	"compatibilityLevel": "JAVA_25",
+	"minVersion": "0.8",
+	"client": [
+		"MixinOptionsScreen",
+		"MixinVideoSettingsScreen"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

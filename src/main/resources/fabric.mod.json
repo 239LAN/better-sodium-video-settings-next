@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "bsvsb",
+	"version": "${version}",
+	"name": "Better Sodium Video Settings Button",
+	"description": "Changes the Sodium Video settings back to the original, You can get to the Sodium Video Settings page via the Vanilla video settings page.",
+	"authors": [
+		"PiemanDev"
+	],
+	"contact": {
+		"homepage": "https://pieman.dev",
+		"sources": "https://github.com/piemanau/better-sodium-video-settings"
+	},
+	"license": "MIT",
+	"icon": "assets/bsvsb/logo.png",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "bsvsb.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"sodium": "*"
+	}
+}
