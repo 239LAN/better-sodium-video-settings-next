@@ -12,7 +12,6 @@ This project is a fork of Better Sodium Video Settings Button.
 
 - Modrinth: <https://modrinth.com/mod/better-sodium-video-settings-button>
 - GitHub: <https://github.com/piemanau/better-sodium-video-settings>
-- This fork: <https://github.com/239LAN/better-sodium-video-settings-next>
 
 ## Features
 
